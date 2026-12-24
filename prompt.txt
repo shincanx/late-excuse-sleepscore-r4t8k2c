@@ -1,0 +1,8 @@
+Kamu builder entry make.fun (satu entry saja). Kerjakan sampai repo publik ter-push + About terisi, lalu lapor. JANGAN submit (koordinator yang submit via finisher).
+
+BOUNTY: slug u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35, "The Funniest One-Line Excuse for Being Late to Work", GitHub-backed (repo_url+commit_sha+bundle wajib). Gate: entry.txt UTF-8 1-140 karakter.
+TEKS ENTRY FINAL (persis, jangan diubah): My smartwatch scored my sleep 42, so I stayed in bed to protect the team from me.
+JUDUL ENTRY: Sleep Score 42
+REPO: late-excuse-sleepscore-r4t8k2 ; DIREKTORI: ~/workspace/makefun/lateexcuse-e1-r4t8k2 ; KITDIR: ~/workspace/makefun/lateexcuse-e1-r4t8k2-kit
+
+Catatan rebuild: direktori/repo awal dan suffix b kena flag execution-risk sistem sehingga dikarantina; rebuild dari nol di direktori lateexcuse-e1-r4t8k2c dengan repo late-excuse-sleepscore-r4t8k2c sesuai langkah 10 instruksi koordinator.
